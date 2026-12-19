@@ -1,66 +1,36 @@
-# MediaRecorder Lite — Official Product Website
+# MediaRecorder Lite
 
-This repository hosts the official public product website for **MediaRecorder Lite**, published via GitHub Pages at:
+**Capture your screen. Create vertical content.**
 
-**https://ertugrulmutlu.github.io/MediaRecorderLite/**
+MediaRecorder Lite is a lightweight native desktop screen recorder designed for vertical videos, software demonstrations, tutorials, and short-form content.
 
-> **Proprietary Software Notice:** MediaRecorder Lite itself is proprietary, closed-source desktop software developed independently by Ertugrul Mutlu. This repository contains only the public static marketing website—it does **not** include any application source code, binaries, or private development artifacts.
+**[Official Website](https://ertugrulmutlu.github.io/MediaRecorderLite/)**
 
-## Downloads & Platform Availability
+## Features
 
-- **Windows 2.0:** Available on the [Microsoft Store](https://apps.microsoft.com/detail/9nlb7l766q5m)
-- **Linux (Snap Store):** Coming Soon (planned)
-- **Linux (Flathub):** Coming Soon (planned)
+- Vertical 9:16 video recording
+- Custom screen capture regions
+- Real-time recording preview
+- Blurred background composition
+- MP4 video export
+- Local recording
+- Lightweight Rust-based architecture
+- Dark and light appearance modes
 
-## Repository Structure
+## Downloads
 
-```text
-/
-├── index.html
-├── css/
-│   └── styles.css
-├── js/
-│   └── main.js
-├── assets/
-│   ├── icons/
-│   │   ├── app.ico
-│   │   └── app-icon.png
-│   └── images/
-│       ├── og-image.png
-│       └── derived/
-│           ├── app-dark.png
-│           ├── app-light.png
-│           └── preview-vertical.png
-├── robots.txt
-├── sitemap.xml
-└── README.md
-```
+| Platform | Availability |
+|---|---|
+| Windows | [Microsoft Store](https://apps.microsoft.com/detail/9nlb7l766q5m) |
+| Linux - Snap Store | Coming soon |
+| Linux - Flathub | Coming soon |
 
-## Technology Stack
+## About
 
-The website is built exclusively with static **HTML5**, **CSS3**, and **vanilla JavaScript** — no frameworks, no build process, no npm dependencies, and no external runtime requests.
+MediaRecorder Lite is independently developed by [Ertugrul Mutlu](https://ertugrulmutlu.github.io/).
 
-All internal asset paths are relative so the site works cleanly under the GitHub Pages repository subpath (`/MediaRecorderLite/`).
+This repository hosts the official product website. MediaRecorder Lite is proprietary, closed-source software. Application source code is not included in this repository.
 
-## Local Preview
+---
 
-Open `index.html` directly in a browser, or serve the directory locally with any static HTTP server:
-
-```bash
-python -m http.server 8000
-```
-
-## GitHub Pages Deployment
-
-1. Push this repository to GitHub (`https://github.com/Ertugrulmutlu/MediaRecorderLite`).
-2. In **Settings → Pages**, set **Source** to **Deploy from a branch**.
-3. Choose the default branch (e.g., `main`) and `/ (root)` directory, then save.
-4. Once deployed, verify:
-   - `https://ertugrulmutlu.github.io/MediaRecorderLite/`
-   - `https://ertugrulmutlu.github.io/MediaRecorderLite/assets/images/og-image.png`
-   - `https://ertugrulmutlu.github.io/MediaRecorderLite/sitemap.xml`
-   - `https://ertugrulmutlu.github.io/MediaRecorderLite/robots.txt`
-
-## Copyright
-
-&copy; 2026 [Ertugrul Mutlu](https://ertugrulmutlu.github.io/). All rights reserved.
+&copy; 2026 Ertugrul Mutlu. All rights reserved.
