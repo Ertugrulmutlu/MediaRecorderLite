@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediaRecorder Lite — Lightweight Vertical Screen Recorder</title>
+  <meta name="description" content="MediaRecorder Lite is an independent, lightweight desktop screen recorder built for vertical 9:16 video creation on Windows, with Linux support in development.">
+  <meta name="author" content="Ertugrul Mutlu">
+  <meta name="theme-color" content="#12161B">
+
+  <link rel="canonical" href="https://ertugrulmutlu.github.io/MediaRecorderLite/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MediaRecorder Lite — Lightweight Vertical Screen Recorder">
+  <meta property="og:description" content="Turn desktop activity into vertical 9:16 video without unnecessary cropping or editing steps. Built for Reels, TikTok, Shorts, and software demos.">
+  <meta property="og:url" content="https://ertugrulmutlu.github.io/MediaRecorderLite/">
+  <meta property="og:site_name" content="MediaRecorder Lite">
+  <meta property="og:image" content="https://ertugrulmutlu.github.io/MediaRecorderLite/assets/images/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MediaRecorder Lite official branding and layered dark and light mode Windows application screenshots">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MediaRecorder Lite — Lightweight Vertical Screen Recorder">
+  <meta name="twitter:description" content="Independent desktop screen recorder designed for vertical 9:16 video workflows. Local processing, minimal interface, MP4 export.">
+  <meta name="twitter:image" content="https://ertugrulmutlu.github.io/MediaRecorderLite/assets/images/og-image.png">
+  <meta name="twitter:image:alt" content="MediaRecorder Lite official branding and layered dark and light mode Windows application screenshots">
+
+  <link rel="icon" href="assets/icons/app.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/icons/app-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MediaRecorder Lite",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Windows",
+    "description": "A lightweight desktop screen recording application focused on creating vertical 9:16 video content with custom capture regions, real-time preview, blurred background composition, and local MP4 export.",
+    "softwareVersion": "2.0",
+    "image": "https://ertugrulmutlu.github.io/MediaRecorderLite/assets/images/og-image.png",
+    "url": "https://ertugrulmutlu.github.io/MediaRecorderLite/",
+    "downloadUrl": "https://apps.microsoft.com/detail/9nlb7l766q5m",
+    "author": {
+      "@type": "Person",
+      "name": "Ertugrul Mutlu",
+      "url": "https://ertugrulmutlu.github.io/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#product" aria-label="MediaRecorder Lite home">
+        <img src="assets/icons/app-icon.png" alt="" width="30" height="30" class="brand-icon">
+        <span class="brand-name" translate="no">MediaRecorder Lite</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#product">Product</a></li>
+          <li><a href="#workflow">Workflow</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#downloads">Downloads</a></li>
+          <li><a href="#whats-new">What's New</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+        <a
+          class="nav-cta"
+          href="https://apps.microsoft.com/detail/9nlb7l766q5m"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Microsoft Store
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero with 3D Interactive Showcase -->
+    <section class="hero" id="product" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker">
+            <span class="rec-indicator" aria-hidden="true"></span>
+            <span>Native desktop recorder for vertical video</span>
+          </div>
+          <h1 id="hero-title">Record vertical video straight from your screen.</h1>
+          <p class="hero-lead">
+            MediaRecorder Lite turns any desktop region into social-media-ready 9:16 video for Instagram Reels, TikTok, YouTube Shorts, and software demos—no cropping, resizing, or heavy editors required.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="button button-record"
+              href="https://apps.microsoft.com/detail/9nlb7l766q5m"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Get on Microsoft Store
+            </a>
+            <a class="button button-steel" href="#features">
+              Explore features
+            </a>
+          </div>
+
+          <ul class="hero-specs" aria-label="Key product facts">
+            <li>Windows 2.0 on Microsoft Store</li>
+            <li>Local MP4 export</li>
+            <li>Linux in development</li>
+          </ul>
+        </div>
+
+        <div class="hero-stage-wrap">
+          <div class="stage-3d" id="hero-stage" data-mode="layered">
+            <div class="stage-orbit" id="hero-orbit">
+              <!-- Back depth plane: Light mode window -->
+              <div class="window-layer layer-light" aria-hidden="true">
+                <img
+                  src="assets/images/derived/app-light.png"
+                  alt=""
+                  width="557"
+                  height="539"
+                  loading="eager"
+                >
+              </div>
+
+              <!-- Primary depth plane: Dark mode window -->
+              <figure class="window-layer layer-dark">
+                <img
+                  src="assets/images/derived/app-dark.png"
+                  alt="MediaRecorder Lite desktop application in dark mode showing Vertical 9:16, Landscape 16:9, and Square 1:1 options, a 1080 by 1920 vertical preview, Change screen area, My recordings, and Start recording buttons."
+                  width="558"
+                  height="537"
+                  fetchpriority="high"
+                  loading="eager"
+                >
+                <figcaption class="visually-hidden">MediaRecorder Lite dark and light mode desktop windows composed in 3D perspective.</figcaption>
+              </figure>
+
+              <!-- Floating front plane: Cropped 9:16 vertical preview with viewfinder brackets -->
+              <div class="layer-preview-card" aria-hidden="true">
+                <span class="vf-corner vf-tl"></span>
+                <span class="vf-corner vf-tr"></span>
+                <span class="vf-corner vf-bl"></span>
+                <span class="vf-corner vf-br"></span>
+                <img
+                  src="assets/images/derived/preview-vertical.png"
+                  alt=""
+                  width="124"
+                  height="255"
+                  loading="eager"
+                >
+                <span class="preview-chip mono">9:16 · 1080×1920</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="stage-switcher" role="group" aria-label="Hero showcase view mode">
+ 
+            <button type="button" class="switcher-btn" data-stage-mode="dark" aria-pressed="false">
+              Dark mode
+            </button>
+            <button type="button" class="switcher-btn" data-stage-mode="light" aria-pressed="false">
+              Light mode
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Workflow Storyboard -->
+    <section class="section section-deep" id="workflow" aria-labelledby="workflow-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 id="workflow-title">Select. Preview. Record. Export.</h2>
+          <p class="section-intro">
+            Every part of the interface follows a direct four-step workflow designed to eliminate unnecessary post-processing.
+          </p>
+        </div>
+
+        <div class="workflow-shell reveal">
+          <div class="workflow-tabs" role="tablist" aria-label="Recording workflow steps">
+            <button type="button" class="wf-tab is-active" role="tab" id="wf-tab-0" aria-selected="true" aria-controls="wf-panel" data-wf-step="0">
+              <span class="wf-num mono">01</span>
+              <span class="wf-label">
+                <strong>Select region</strong>
+                <span>Pick the exact area of your desktop to capture with custom region selection.</span>
+              </span>
+            </button>
+
+            <button type="button" class="wf-tab" role="tab" id="wf-tab-1" aria-selected="false" aria-controls="wf-panel" data-wf-step="1">
+              <span class="wf-num mono">02</span>
+              <span class="wf-label">
+                <strong>Preview vertical framing</strong>
+                <span>Inspect the live 9:16 output and blurred background composition before recording.</span>
+              </span>
+            </button>
+
+            <button type="button" class="wf-tab" role="tab" id="wf-tab-2" aria-selected="false" aria-controls="wf-panel" data-wf-step="2">
+              <span class="wf-num mono">03</span>
+              <span class="wf-label">
+                <strong>Start recording</strong>
+                <span>Begin capture after a brief countdown from the crimson Start recording trigger.</span>
+              </span>
+            </button>
+
+            <button type="button" class="wf-tab" role="tab" id="wf-tab-3" aria-selected="false" aria-controls="wf-panel" data-wf-step="3">
+              <span class="wf-num mono">04</span>
+              <span class="wf-label">
+                <strong>Export MP4 locally</strong>
+                <span>Save your finished vertical video directly to disk—ready for Reels, TikTok, or Shorts.</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="workflow-visual" id="wf-panel" role="tabpanel" aria-labelledby="wf-tab-0" data-active-step="0">
+            <div class="wf-canvas">
+              <!-- Step 01: Capture region -->
+              <div class="wf-scene wf-scene-0">
+                <div class="capture-grid-plane">
+                  <div class="capture-selection-box">
+                    <span class="vf-corner vf-tl"></span>
+                    <span class="vf-corner vf-tr"></span>
+                    <span class="vf-corner vf-bl"></span>
+                    <span class="vf-corner vf-br"></span>
+                    <img src="assets/images/derived/preview-vertical.png" alt="Selected vertical desktop capture preview" width="124" height="255" loading="lazy">
+                    <span class="capture-pill mono">Area selected</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 02: Live 9:16 preview inside app -->
+              <div class="wf-scene wf-scene-1">
+                <div class="wf-app-card">
+                  <img src="assets/images/derived/app-dark.png" alt="Real-time 9:16 preview inside MediaRecorder Lite" width="558" height="537" loading="lazy">
+                  <div class="preview-focus-ring" aria-hidden="true"></div>
+                </div>
+              </div>
+
+              <!-- Step 03: Recording trigger -->
+              <div class="wf-scene wf-scene-2">
+                <div class="wf-rec-card">
+                  <div class="wf-rec-frame">
+                    <span class="vf-corner vf-tl vf-red"></span>
+                    <span class="vf-corner vf-tr vf-red"></span>
+                    <span class="vf-corner vf-bl vf-red"></span>
+                    <span class="vf-corner vf-br vf-red"></span>
+                    <img src="assets/images/derived/preview-vertical.png" alt="Active vertical capture frame" width="124" height="255" loading="lazy">
+                  </div>
+                  <div class="wf-rec-bar">
+                    <span class="rec-indicator" aria-hidden="true"></span>
+                    <span>Countdown → Local capture</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 04: Export MP4 -->
+              <div class="wf-scene wf-scene-3">
+                <div class="wf-export-stack">
+                  <div class="export-back-card" aria-hidden="true"></div>
+                  <div class="export-main-card">
+                    <img src="assets/images/derived/preview-vertical.png" alt="Exported vertical MP4 frame preview" width="124" height="255" loading="lazy">
+                    <div class="export-meta">
+                      <span class="export-format mono">.MP4</span>
+                      <span>1080×1920 · Local file</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dark vs Light Mode Interactive Comparison -->
+    <section class="section section-compare" id="appearance" aria-labelledby="appearance-title">
+      <div class="container">
+        <div class="section-header section-header-center reveal">
+          <h2 id="appearance-title">Crafted for dark and light workspaces.</h2>
+          <p class="section-intro">
+            Drag the divider to compare the real MediaRecorder Lite dark and light appearance modes pixel for pixel.
+          </p>
+        </div>
+
+        <div class="compare-shell reveal">
+          <div class="compare-frame" id="compare-frame" style="--split: 52%;">
+            <img
+              class="compare-img compare-light"
+              src="assets/images/derived/app-light.png"
+              alt="MediaRecorder Lite interface in light mode"
+              width="557"
+              height="539"
+              loading="lazy"
+            >
+            <div class="compare-dark-wrap">
+              <img
+                class="compare-img compare-dark"
+                src="assets/images/derived/app-dark.png"
+                alt="MediaRecorder Lite interface in dark mode"
+                width="558"
+                height="537"
+                loading="lazy"
+              >
+            </div>
+            <div class="compare-handle" aria-hidden="true">
+              <span class="compare-grip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true">
+                  <path d="m9 7-5 5 5 5M15 7l5 5-5 5"/>
+                </svg>
+              </span>
+            </div>
+            <input
+              type="range"
+              class="compare-range"
+              id="compare-range"
+              min="8"
+              max="92"
+              value="52"
+              aria-label="Compare dark mode and light mode application screenshots"
+            >
+          </div>
+
+          <div class="compare-labels" aria-hidden="true">
+            <span class="compare-tag tag-dark">Dark mode <span class="mono">#181C21</span></span>
+            <span class="compare-tag tag-light">Light mode <span class="mono">#FAFAF8</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Capabilities -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 id="features-title">Focused essentials, no clutter.</h2>
+          <p class="section-intro">
+            Built for creators and developers sharing short-form desktop video—not for replacing comprehensive broadcasting suites or professional video editors.
+          </p>
+        </div>
+
+        <div class="bento-grid reveal">
+          <article class="bento-card bento-wide">
+            <div class="bento-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" width="22" height="22" aria-hidden="true">
+                <rect x="7" y="3" width="10" height="18" rx="2"/>
+              </svg>
+            </div>
+            <h3>Vertical 9:16 recording</h3>
+            <p>
+              Capture content framed for Instagram Reels, TikTok, and YouTube Shorts from the start. The interface also includes quick Landscape (16:9) and Square (1:1) format selectors visible right at the top of the window.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" width="22" height="22" aria-hidden="true">
+                <path d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/>
+              </svg>
+            </div>
+            <h3>Custom capture regions</h3>
+            <p>Choose the exact window or desktop area to record and adjust it quickly whenever your layout changes.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" width="22" height="22" aria-hidden="true">
+                <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/>
+                <circle cx="12" cy="12" r="2.75"/>
+              </svg>
+            </div>
+            <h3>Real-time preview</h3>
+            <p>See your vertical framing live before pressing Start recording, so every take matches the final output.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" width="22" height="22" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2"/>
+                <rect x="8.5" y="7" width="7" height="10" rx="1" fill="currentColor" fill-opacity="0.22"/>
+              </svg>
+            </div>
+            <h3>Blurred background composition</h3>
+            <p>Fill unused vertical space cleanly behind horizontal or compact captures without harsh black bars.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" width="22" height="22" aria-hidden="true">
+                <path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/>
+                <path d="m9.5 12 1.8 1.8 3.5-3.8"/>
+              </svg>
+            </div>
+            <h3>Local recording &amp; MP4 export</h3>
+            <p>Everything stays on your machine with no cloud uploads or account requirements. Finished clips export as standard MP4 files.</p>
+          </article>
+
+          <article class="bento-card bento-full">
+            <div class="bento-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" width="22" height="22" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 7v5l3 2"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Minimal interface built to stay out of the way</h3>
+              <p>
+                A recording countdown, direct access to My recordings, and native dark and light appearance modes keep short software demos, tutorials, and product showcases effortless.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Native Rust Architecture -->
+    <section class="section section-deep" id="architecture" aria-labelledby="architecture-title">
+      <div class="container arch-grid">
+        <div class="arch-copy reveal">
+          <h2 id="architecture-title">Rebuilt from Python to Rust.</h2>
+          <p>
+            In December 2026, MediaRecorder Lite 2.0 replaced its original Python-based architecture with a native Rust implementation—targeting smaller packages, better resource management, native desktop integration, cross-platform readiness, and long-term maintainability.
+          </p>
+          <p>
+            The Windows 2.0 build includes native preview and recording using CPU, NVIDIA NVENC, and DXGI-related technologies, validated with 38 passing tests.
+          </p>
+
+          <dl class="tech-facts" aria-label="Windows 2.0 technical highlights">
+            <div>
+              <dt>Validation</dt>
+              <dd class="mono">38 passing tests</dd>
+            </div>
+            <div>
+              <dt>Capture stack</dt>
+              <dd>CPU, NVIDIA NVENC, DXGI</dd>
+            </div>
+            <div>
+              <dt>Linux target</dt>
+              <dd>Ubuntu 24.04 (X11 &amp; Wayland)</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="size-panel reveal" id="size-panel">
+          <div class="size-hero-metric">
+            <span class="size-figure mono">~68%</span>
+            <span class="size-caption">smaller distribution package</span>
+          </div>
+
+          <div class="size-bars">
+            <div class="size-bar-group">
+              <div class="size-bar-label">
+                <span>Previous Python package</span>
+                <span class="mono">~94.5&nbsp;MB</span>
+              </div>
+              <div class="size-track" role="img" aria-label="Previous Python package approximately 94.5 megabytes">
+                <div class="size-fill fill-prev" style="--target-w: 100%"></div>
+              </div>
+            </div>
+
+            <div class="size-bar-group">
+              <div class="size-bar-label">
+                <span>Rust-based 2.0 package</span>
+                <span class="mono">29.83&nbsp;MB</span>
+              </div>
+              <div class="size-track" role="img" aria-label="Rust-based 2.0 package 29.83 megabytes">
+                <div class="size-fill fill-rust" style="--target-w: 31.6%"></div>
+              </div>
+            </div>
+          </div>
+
+          <p class="size-disclaimer">
+            Measured values compare application distribution package size only. Package-size reduction is distinct from runtime CPU, memory, or latency performance, and no unverified runtime benchmarks are claimed.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Downloads & Availability -->
+    <section class="section" id="downloads" aria-labelledby="downloads-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 id="downloads-title">Downloads and platform availability.</h2>
+          <p class="section-intro">
+            Download MediaRecorder Lite strictly from official distribution channels. Internal Linux development artifacts are not published here.
+          </p>
+        </div>
+
+        <div class="downloads-grid reveal">
+          <article class="dl-card dl-card-primary">
+            <div class="dl-head">
+              <div>
+                <h3>Windows</h3>
+                <p class="dl-channel">Microsoft Store</p>
+              </div>
+              <span class="status-pill pill-live">Available</span>
+            </div>
+            <p class="dl-desc">
+              MediaRecorder Lite 2.0 is available now on the Microsoft Store. Originally launched on May 18, 2026 and rebuilt in native Rust for version 2.0.
+            </p>
+            <a
+              class="button button-record button-block"
+              href="https://apps.microsoft.com/detail/9nlb7l766q5m"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Get on Microsoft Store
+            </a>
+          </article>
+
+          <article class="dl-card">
+            <div class="dl-head">
+              <div>
+                <h3>Linux</h3>
+                <p class="dl-channel">Snap Store</p>
+              </div>
+              <span class="status-pill pill-soon">Coming Soon</span>
+            </div>
+            <p class="dl-desc">
+              Targeting Ubuntu 24.04 (x86-64). Recording tests have passed on both X11 and Wayland. Public Snap Store distribution is planned and not yet available.
+            </p>
+            <button type="button" class="button button-disabled button-block" disabled>
+              Coming Soon
+            </button>
+          </article>
+
+          <article class="dl-card">
+            <div class="dl-head">
+              <div>
+                <h3>Linux</h3>
+                <p class="dl-channel">Flathub</p>
+              </div>
+              <span class="status-pill pill-soon">Coming Soon</span>
+            </div>
+            <p class="dl-desc">
+              Flathub distribution is planned alongside Snap Store once Linux packaging and validation are complete. Not yet publicly available.
+            </p>
+            <button type="button" class="button button-disabled button-block" disabled>
+              Coming Soon
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product History & What's New -->
+    <section class="section section-deep" id="whats-new" aria-labelledby="timeline-title">
+      <div class="container timeline-wrap">
+        <div class="section-header reveal">
+          <h2 id="timeline-title">Product history and what's new.</h2>
+          <p class="section-intro">
+            From a practical workflow shortcut during OpenAnima development to a native Rust desktop product.
+          </p>
+        </div>
+
+        <ol class="timeline reveal">
+          <li class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-date mono">Origin</div>
+            <div class="tl-content">
+              <h3>Born during OpenAnima development</h3>
+              <p>
+                Built to solve the tedious cropping, resizing, and editing required when creating short Instagram promotional clips and software demos from desktop recordings.
+              </p>
+            </div>
+          </li>
+
+          <li class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-date mono">May 18, 2026</div>
+            <div class="tl-content">
+              <h3>Initial Microsoft Store release</h3>
+              <p>
+                Published on Windows with custom region selection, real-time 9:16 preview, blurred background composition, countdown, dark and light modes, and local MP4 export.
+              </p>
+            </div>
+          </li>
+
+          <li class="tl-item tl-item-accent">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-date mono">December 2026</div>
+            <div class="tl-content">
+              <h3>MediaRecorder Lite 2.0 &amp; Rust rewrite</h3>
+              <p>
+                Transitioned from Python to native Rust, reducing the Windows package from approximately 94.5&nbsp;MB to 29.83&nbsp;MB (~68%). Added native Windows preview and recording with CPU, NVIDIA NVENC, and DXGI-related technologies, validated with 38 passing tests. Now available on the Microsoft Store.
+              </p>
+            </div>
+          </li>
+
+          <li class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-date mono">In validation</div>
+            <div class="tl-content">
+              <h3>Linux X11 and Wayland testing</h3>
+              <p>
+                Targeting Ubuntu 24.04 on x86-64. Both X11 and Wayland display environments have completed successful recording tests.
+              </p>
+            </div>
+          </li>
+
+          <li class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-date mono">Planned</div>
+            <div class="tl-content">
+              <h3>Public Linux store releases</h3>
+              <p>
+                Snap Store and Flathub distribution planned once public packaging and review are complete.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- About the Developer -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-panel reveal">
+          <div class="about-copy">
+            <h2 id="about-title">Independently crafted desktop software.</h2>
+            <p class="about-lead">
+              MediaRecorder Lite is a closed-source product developed independently by Ertugrul Mutlu.
+            </p>
+            <p>
+              Guided by simplicity, privacy-conscious local processing, minimal resource consumption, and practical utility without unnecessary cloud dependencies or feature bloat.
+            </p>
+            <p class="about-note">
+              This public website documents the product and its availability; the application source code is not publicly distributed.
+            </p>
+            <div class="about-actions">
+              <a
+                class="button button-steel"
+                href="https://ertugrulmutlu.github.io/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Visit Ertugrul Mutlu's website
+              </a>
+            </div>
+          </div>
+
+          <aside class="about-meta-card" aria-label="Product summary">
+            <div class="about-identity">
+              <span class="about-app-icon" aria-hidden="true">
+                <img src="assets/icons/app-icon.png" alt="" width="48" height="48" loading="lazy">
+              </span>
+              <div>
+                <strong translate="no">MediaRecorder Lite</strong>
+                <span>Independent desktop utility</span>
+              </div>
+            </div>
+
+            <dl class="about-facts">
+              <div>
+                <dt>Developer</dt>
+                <dd>Ertugrul Mutlu</dd>
+              </div>
+              <div>
+                <dt>Origin</dt>
+                <dd>OpenAnima workflow</dd>
+              </div>
+              <div>
+                <dt>Source model</dt>
+                <dd>Closed-source</dd>
+              </div>
+              <div>
+                <dt>Processing</dt>
+                <dd>Local only (no cloud)</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-deep" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-wrap">
+        <div class="section-header reveal">
+          <h2 id="faq-title">Frequently asked questions.</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>What is MediaRecorder Lite designed for?</summary>
+            <p>
+              MediaRecorder Lite is designed for turning desktop activity into vertical 9:16 video for Instagram Reels, TikTok, YouTube Shorts, software demonstrations, short tutorials, and product showcases—without complex recording or video editing workflows.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Which operating systems are supported?</summary>
+            <p>
+              Windows is the publicly available platform, distributed via the Microsoft Store. Linux support—initially targeting Ubuntu 24.04 (x86-64) on both X11 and Wayland—is currently under development and validation.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How does vertical video recording work?</summary>
+            <p>
+              Select a custom screen capture region, preview the live vertical 9:16 composition with optional blurred background fill, begin recording after the countdown, and export directly to an MP4 file.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are recordings uploaded to any cloud service?</summary>
+            <p>
+              No. MediaRecorder Lite processes and stores recordings locally on your computer with no unnecessary cloud dependencies.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Where can I download MediaRecorder Lite?</summary>
+            <p>
+              For Windows, MediaRecorder Lite 2.0 is available from the official Microsoft Store listing at
+              <a href="https://apps.microsoft.com/detail/9nlb7l766q5m" target="_blank" rel="noopener noreferrer">apps.microsoft.com/detail/9nlb7l766q5m</a>.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>When will the Linux version be available?</summary>
+            <p>
+              No public release date has been announced. Recording tests on Ubuntu 24.04 (x86-64) have passed on both X11 and Wayland, and distribution through the Snap Store and Flathub is planned.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <img src="assets/icons/app-icon.png" alt="" width="28" height="28" class="brand-icon">
+          <span class="brand-name" translate="no">MediaRecorder Lite</span>
+        </a>
+        <p>Independently developed by Ertugrul Mutlu.</p>
+      </div>
+
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="#product">Product</a></li>
+          <li><a href="#workflow">Workflow</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#downloads">Downloads</a></li>
+          <li><a href="#whats-new">What's New</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-external">
+        <a href="https://apps.microsoft.com/detail/9nlb7l766q5m" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
+        <a href="https://ertugrulmutlu.github.io/" target="_blank" rel="noopener noreferrer">Developer website</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Ertugrul Mutlu. MediaRecorder Lite is closed-source desktop software.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
